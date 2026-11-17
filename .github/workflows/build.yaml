@@ -132,7 +132,7 @@ jobs:
         platform:
           - runner: macos-latest
             target: x86_64
-          - runner: macos-14
+          - runner: macos-15
             target: aarch64
     steps:
       - uses: actions/checkout@v4
@@ -301,7 +301,7 @@ jobs:
     name: Testing on macos
     # TODO: downgrade from "latest" to 14 due to MacOS 15 suddenly failing a lot of tests
     # -> should be lifted once we add image logging artifacts to easily debug CI environment
-    runs-on: macos-14
+    runs-on: macos-15
     needs: [macos]
     steps:
       - uses: actions/setup-python@v5
