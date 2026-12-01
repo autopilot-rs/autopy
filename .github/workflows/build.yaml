@@ -18,9 +18,9 @@ jobs:
     strategy:
       matrix:
         platform:
-          - runner: ubuntu-latest
+          - runner: ubuntu-24.04
             target: x86_64
-          - runner: ubuntu-latest
+          - runner: ubuntu-24.04
             target: x86
     steps:
       - uses: actions/checkout@v4
@@ -212,7 +212,7 @@ jobs:
 
   testing-linux:
     name: Testing on linux
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: [linux]
     steps:
       - uses: actions/setup-python@v5
